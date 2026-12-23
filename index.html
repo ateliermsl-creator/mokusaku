@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant-TW" data-v="42">
+<html lang="zh-Hant-TW" data-v="43">
 <head>
   <meta charset="utf-8">
   <!-- 內容安全政策：只允許本站的程式與資源；不載入任何外部網站的內容（樣式允許行內 style 屬性，因為圖形與版面有用到） -->
@@ -32,16 +32,17 @@
   <!-- 電腦版側欄導覽（寬度 900px 以上才顯示；手機版仍用上方標題列與首頁卡片） -->
   <nav id="sidenav" aria-label="主選單">
     <a class="sn-brand" href="#/"><img src="icons/icon-192.png" alt="" width="40" height="40"><span>柴柴木作</span></a>
-    <a href="#/" data-nav="home"><span class="sn-ic" aria-hidden="true">🏠</span>首頁</a>
-    <a href="#/calc" data-nav="calc"><span class="sn-ic" aria-hidden="true">🧮</span>木作計算機</a>
-    <a href="#/joint" data-nav="joint"><span class="sn-ic" aria-hidden="true">🪚</span>仕口・継手</a>
-    <a href="#/glossary" data-nav="glossary"><span class="sn-ic" aria-hidden="true">📖</span>名詞對照庫</a>
-    <a href="#/exam" data-nav="exam"><span class="sn-ic" aria-hidden="true">📝</span>匠師備考</a>
+    <a href="#/" data-nav="home"><span class="sn-ic"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7M6 9.500V20h12V9.500M10 20v-5h4v5"/></svg></span>首頁</a>
+    <a href="#/calc" data-nav="calc"><span class="sn-ic"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></span>木作計算機</a>
+    <a href="#/joint" data-nav="joint"><span class="sn-ic"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h6l1.5 2L9 12l1.5 2L9 16H3zM21 8h-6l-1.5 2 1.5 2-1.5 2 1.5 2h6z"/></svg></span>仕口・継手</a>
+    <a href="#/glossary" data-nav="glossary"><span class="sn-ic"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.500-.5 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5c-3.500-.5-6.500 0-8.500 1.500zM12 6.500v13"/></svg></span>名詞對照庫</a>
+    <a href="#/exam" data-nav="exam"><span class="sn-ic"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9zM7 5.500H6A1.500 1.500 0 0 0 4.500 7v12A1.500 1.500 0 0 0 6 20.500h12a1.500 1.500 0 0 0 1.500-1.500V7A1.500 1.500 0 0 0 18 5.500h-1M8.500 12.500l2 2 4-4.500M8.500 17h7"/></svg></span>匠師備考</a>
   </nav>
   <header id="topbar" hidden>
     <a id="backBtn" href="#/calc" aria-label="回計算機選單" title="回計算機選單" hidden><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg></a>
     <a id="homeBtn" href="#/" aria-label="回首頁" title="回首頁"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 3.2 2.6 11.6a.8.8 0 0 0 .5 1.4H5v7.2c0 .5.4.8.8.8H10v-5.6h4V20h4.2c.5 0 .8-.3.8-.8V13h1.9a.8.8 0 0 0 .5-1.4L12 3.2z"/></svg></a>
     <h1><span id="topTitle">柴柴木作</span> <i class="jp" id="topJp"></i></h1>
+    <button type="button" class="out-toggle" id="outBtnTop" aria-pressed="false" aria-label="戶外模式（高對比大字）"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2.500M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300l1.800 1.800M16.900 16.900l1.800 1.800M5.300 18.700l1.800-1.800M16.900 7.100l1.800-1.800"/></svg><span class="ot-t"><b>戶外模式：<span class="out-state">關</span></b><small>高對比大字</small></span></button>
   </header>
 
   <div id="iab" hidden></div>
@@ -49,24 +50,22 @@
   <main>
     <!-- 首頁 -->
     <section id="page-home" hidden>
+      <header class="hero">
+        <img src="icons/icon-192.png" alt="柴柴木作的吉祥物：戴頭巾的柴犬木匠" width="64" height="64">
+        <div class="hero-t"><h1>柴柴木作</h1><p>日式大木作工具箱・台尺與規矩術</p><p class="jp">大工・墨付け・規矩術</p></div>
+        <button type="button" class="out-toggle" id="outBtn" aria-pressed="false" aria-label="戶外模式（高對比大字）"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2.500M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300l1.800 1.800M16.900 16.900l1.800 1.800M5.300 18.700l1.800-1.800M16.900 7.100l1.800-1.800"/></svg><span class="ot-t"><b>戶外模式：<span class="out-state">關</span></b><small>高對比大字</small></span></button>
+      </header>
       <div class="hint" id="instHint" hidden>
-        📲 把工具箱放到手機桌面，像 App 一樣使用，沒有網路也能開。<br>
+        <span class="hint-t">把工具箱放到手機桌面，像 App 一樣使用，沒有網路也能開。</span>
         <a href="#/install">看教學</a>
         <button type="button" id="instHide">不用提醒</button>
       </div>
-      <section class="hero">
-        <img src="icons/icon-512.png" alt="柴柴木作的吉祥物：戴頭巾的柴犬木匠" width="132" height="132">
-        <h1>柴柴木作</h1>
-        <p>日式大木作工具箱・台尺與規矩術，現場隨身好用</p>
-        <p class="jp">大工・墨付け・規矩術</p>
-      </section>
-      <a class="tool" href="#/calc"><div class="ph">🧮</div><div><b>木作計算機 <i class="jp">電卓</i></b><small>坡度換算・勾股玄・角梁谷木・屋頂伏圖・屋面面積・台尺混算・三邊・速查表</small></div><span class="arrow">›</span></a>
-      <a class="tool" href="#/joint"><div class="ph">🪚</div><div><b>仕口・継手 比例速查 <i class="jp">しぐち・つぎて</i></b><small>輸入材成，算出追掛大栓継ぎ、鎌継ぎ、腰掛蟻継ぎ、金輪継ぎ各部尺寸，看圖與 3D；比例出自文獻與施工案例</small></div><span class="arrow">›</span></a>
-      <a class="tool" href="#/glossary"><div class="ph">📖</div><div><b>台日大木作名詞＆構架對照庫</b><small>日本・台灣傳統・現場行話四維對照；點構架圖查名稱</small></div><span class="arrow">›</span></a>
-      <a class="tool" href="#/exam"><div class="ph">📝</div><div><b>匠師備考 <i class="jp">試験対策</i></b><small>傳統匠師資格審查（日式大木作）：法規與名詞練習題、錯題本、術科防扣分提醒</small></div><span class="arrow">›</span></a>
-      <button type="button" class="tool" id="outBtn" aria-pressed="false"><div class="ph">☀️</div><div><b>戶外模式：<span id="outBtnState">關</span></b><small>大太陽下用：字放大、高對比、一律淺色。點一下切換</small></div></button>
-      <a class="tool" href="#/install"><div class="ph">📲</div><div><b>加到手機桌面</b><small>像 App 一樣使用・教學</small></div><span class="arrow">›</span></a>
-      <div class="tool soon"><div class="ph">＋</div><div><b>更多工具開發中</b><small>金輪継ぎ等更多継手、轉角樓梯、等分割、下料 <span class="jp">木取り</span>　敬請期待</small></div></div>
+      <a class="tool main" href="#/calc"><div class="ph"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></div><div class="tx"><b>木作計算機 <i class="jp">電卓</i></b><small>坡度換算・勾股玄・角梁谷木・屋頂伏圖・屋面面積・台尺混算・三邊・速查表</small></div><span class="arrow" aria-hidden="true">›</span></a>
+      <a class="tool" href="#/joint"><div class="ph"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h6l1.5 2L9 12l1.5 2L9 16H3zM21 8h-6l-1.5 2 1.5 2-1.5 2 1.5 2h6z"/></svg></div><div class="tx"><b>仕口・継手 比例速查 <i class="jp">しぐち・つぎて</i><em class="badge">3D</em></b><small>輸入材成，算出追掛大栓継ぎ、鎌継ぎ、腰掛蟻継ぎ、金輪継ぎ各部尺寸，看圖與 3D；比例出自文獻與施工案例</small></div><span class="arrow" aria-hidden="true">›</span></a>
+      <a class="tool" href="#/glossary"><div class="ph"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.500-.5 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5c-3.500-.5-6.500 0-8.500 1.500zM12 6.500v13"/></svg></div><div class="tx"><b>台日大木作名詞＆構架對照庫</b><small>日本・台灣傳統・現場行話四維對照；點構架圖查名稱</small></div><span class="arrow" aria-hidden="true">›</span></a>
+      <a class="tool" href="#/exam"><div class="ph"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9zM7 5.500H6A1.500 1.500 0 0 0 4.500 7v12A1.500 1.500 0 0 0 6 20.500h12a1.500 1.500 0 0 0 1.500-1.500V7A1.500 1.500 0 0 0 18 5.500h-1M8.500 12.500l2 2 4-4.500M8.500 17h7"/></svg></div><div class="tx"><b>匠師備考 <i class="jp">試験対策</i></b><small>傳統匠師資格審查（日式大木作）：法規與名詞練習題、錯題本、術科防扣分提醒</small></div><span class="arrow" aria-hidden="true">›</span></a>
+      <a class="tool" href="#/install"><div class="ph"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.500" y="2.500" width="11" height="19" rx="2.500"/><path d="M12 8v6m-2.500-2.500L12 14l2.500-2.500M10.500 18.500h3"/></svg></div><div class="tx"><b>加到手機桌面</b><small>像 App 一樣使用・教學</small></div><span class="arrow" aria-hidden="true">›</span></a>
+      <div class="tool soon"><div class="ph"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg></div><div class="tx"><b>更多工具開發中</b><small>更多継手、轉角樓梯、等分割、下料 <span class="jp">木取り</span>　敬請期待</small></div></div>
     </section>
 
     <!-- 加到手機桌面 -->

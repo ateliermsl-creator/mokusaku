@@ -14,7 +14,7 @@ import { createExamUI } from './exam-ui.js';
 
 const $ = (id) => document.getElementById(id);
 const STORE = 'mokusaku.v1';
-const VERSION = '42'; // 與 sw.js 的 VERSION、index.html 的 <html data-v> 必須一致
+const VERSION = '43'; // 與 sw.js 的 VERSION、index.html 的 <html data-v> 必須一致
 
 /* ---------- 儲存（localStorage 可能被擋，全部包 try） ---------- */
 let state = {};
@@ -25,13 +25,13 @@ function save() { try { localStorage.setItem(STORE, JSON.stringify(state)); } ca
 function applyOutdoor() {
   const on = state.outdoor === true;
   document.documentElement.classList.toggle('outdoor', on);
-  $('outBtnState').textContent = on ? '開' : '關';
-  $('outBtn').setAttribute('aria-pressed', String(on));
+  document.querySelectorAll('.out-state').forEach((el) => { el.textContent = on ? '開' : '關'; });
+  document.querySelectorAll('.out-toggle').forEach((el) => el.setAttribute('aria-pressed', String(on)));
   $('st-out').value = on ? '1' : '0';
 }
 function setOutdoor(on) { state.outdoor = !!on; save(); applyOutdoor(); }
 applyOutdoor();
-$('outBtn').addEventListener('click', () => setOutdoor(state.outdoor !== true));
+document.querySelectorAll('.out-toggle').forEach((el) => el.addEventListener('click', () => setOutdoor(state.outdoor !== true)));
 $('st-out').addEventListener('input', () => setOutdoor($('st-out').value === '1'));
 
 /* ---------- 顯示小工具 ---------- */
